@@ -603,7 +603,7 @@ class PyiCloudService(object):
     def __str__(self):
         as_unicode = self.__unicode__()
         if PY2:
-            return as_unicode.encode("utf-8", "ignore")
+            return as_unicode.encode('utf-8', 'replace')
         return as_unicode
 
     def __repr__(self):

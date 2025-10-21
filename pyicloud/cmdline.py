@@ -329,12 +329,6 @@ def main(args=None):
             # Display a Silent Message on the device
             if command_line.silentmessage:
                 if command_line.device_id:
-                    dev.display_message(
-                        subject="A Silent Message",
-                        message=command_line.silentmessage,
-                        sounds=False,
-                    )
-                else:
                     raise RuntimeError(
                         "%s %s"
                         % (
@@ -342,6 +336,12 @@ def main(args=None):
                             "on a singular device.",
                             DEVICE_ERROR,
                         )
+                    )
+                else:
+                    dev.display_message(
+                        subject="A Silent Message",
+                        message=command_line.silentmessage,
+                        sounds=False,
                     )
 
             # Enable Lost mode

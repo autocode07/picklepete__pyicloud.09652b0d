@@ -286,8 +286,6 @@ def main(args=None):
             if command_line.longlist:
                 print("-" * 30)
                 print(contents["name"])
-                for key in contents:
-                    print("%20s - %s" % (key, contents[key]))
             elif command_line.list:
                 print("-" * 30)
                 print("Name - %s" % contents["name"])
